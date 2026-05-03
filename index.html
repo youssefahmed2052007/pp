@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="canvas"></canvas>
+
+    <div id="start-overlay">
+        <div class="start-content">
+            <div class="cake">
+                <div class="candle"></div>
+                <div class="top-layer"></div>
+                <div class="bottom-layer"></div>
+            </div>
+            <h1 class="start-title">جاهز اغزال? ✨</h1>
+            <button id="start-btn">والاااان مع الفجاة الكبرى</button>
+        </div>
+    </div>
+
+    <audio id="music" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="content" id="main-content">
+        <h1 class="header-title">Happy Birthday 7abobty</h1>
+
+        <div class="gallery">
+            <div class="main-img"><img src="photo1.jpg" class="moving"></div>
+            <div class="sub-imgs">
+                <img src="photo2.jpg" class="moving">
+                <img src="photo3.jpg" class="moving">
+            </div>
+        </div>
+
+        <div class="env-wrapper">
+            <div id="envelope" class="envelope">
+                <div class="env-top"></div>
+                <div class="letter">
+                    <p>كل سنه وانت طيبة يحبوبة كل سنه وانت احسن حد اختارو قلبي انا عارف اني جيت عليكي كتير عارف انك زعلانه مني ومش عايزة تكلميني بس عايزك تعرفي اني بحبك اوي بحبك ومحبتش قدك بحبك وهعمل اي حاجه علشانك يروح قلب حبيبك يكل حياة حبيبك كل سنه وانت هدية ربنا ليا كل سنه وانت اجمل بنت شافتها عيني كل سنه وانت الحضن الي كان بيطلعني من كل حاجه وحشة والضحكة الي كانت بتخليني احسن 
+انت الشخص الي قلبي حبو واختارو انت كل حاجه ليا 
+متزعليش من حبيبك علشان انت كل حياة حبيبك ووعد مني مش هفرط فيكي ولا هسيبك هفضل لازقلك ووراكي وراكي لحد متكوني فبيتي مراتي وأم عيالي الي حبيتها وهعمل اي حاجه علشانها دي هدية صغننه اوي ليكي اه طلعت عيني واتعلمتها علشانك بس بجد كلو لأجل عيون حبيبة قلبي واحلى من تم 19 على فكرة🌚</p>
+                </div>
+            </div>
+            <p class="hint">خشي برجلك اليمين 💌</p>
+        </div>
+
+        <div class="question-area">
+            <p class="question">عجبتك الهدية ابت🌚? 🎁</p>
+            <div class="btns-container">
+                <button id="yes-btn">ايواا عجبتني! ✅</button>
+                <button id="no-btn">لا وحشة ❌</button>
+            </div>
+        </div>
+
+        <footer class="qr-footer">
+            <p class="question"></p> ابتQRامسحي ال 🌚! 🎁✨</p>
+            <img src="qr-code.png" class="qr-img">
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
